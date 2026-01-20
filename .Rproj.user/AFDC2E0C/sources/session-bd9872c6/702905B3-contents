@@ -1,0 +1,16 @@
+# R workspace and history
+.RData*
+.Rhistory*
+.Rprofile*
+*.bak
+*.fromdisabled
+*.Tmp*
+.gitignore.bak
+
+# Renv
+renv.disabled/
+renv/
+
+# Logs
+source-log-*.txt
+

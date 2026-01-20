@@ -1,0 +1,27 @@
+{
+    "id": "20BDE766",
+    "path": "~/Shiny_1/helpers.R",
+    "project_path": "helpers.R",
+    "type": "r_source",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1760437461419.0,
+    "source_on_save": false,
+    "relative_order": 3,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "33,0",
+        "scrollLine": "19"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1761857196,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1761857196901,
+    "read_only": false,
+    "read_only_alternatives": []
+}

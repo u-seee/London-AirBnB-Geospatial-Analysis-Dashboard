@@ -1,0 +1,34 @@
+{
+    "type": [
+        2,
+        2,
+        0,
+        1,
+        2,
+        0,
+        1,
+        2,
+        0,
+        2,
+        0,
+        0,
+        1,
+        2
+    ],
+    "data": [
+        "\nR version 4.5.1 (2025-06-13 ucrt) -- \"Great Square Root\"\nCopyright (C) 2025 The R Foundation for Statistical Computing\nPlatform: x86_64-w64-mingw32/x64\n\nR is free software and comes with ABSOLUTELY NO WARRANTY.\nYou are welcome to redistribute it under certain conditions.\nType 'license()' or 'licence()' for distribution details.\n\nR is a collaborative project with many contributors.\nType 'contributors()' for more information and\n'citation()' on how to cite R or R packages in publications.\n\nType 'demo()' for ",
+        "some demos, 'help()' for on-line help, or\n'help.start()' for an HTML browser interface to help.\nType 'q()' to quit R.\n\nℹ Using R 4.5.1 (lockfile was generated with R 4.4.3)\n- Project '~/Shiny_1' loaded. [renv 1.1.5]\n- One or more packages recorded in the lockfile are not installed.\n- Use `\u001B]8;;x-r-run:renv::status()\u0007renv::status()\u001B]8;;\u0007` for more details.\n",
+        "> ",
+        "1+1",
+        "[1] 2\n",
+        "> ",
+        "install.packages(\"renv\")",
+        "# Downloading packages -------------------------------------------------------\n- Downloading renv from CRAN ...                OK [2.2 Mb in 0.88s]\nSuccessfully downloaded 1 package in 7 seconds.\n\nThe following package(s) will be installed:\n- renv [1.1.5]\nThese packages will be installed into \"~/Shiny_1/renv/library/windows/R-4.5/x86_64-w64-mingw32\".\n\n",
+        "Do you want to proceed? [Y/n]: ",
+        "# Installing packages --------------------------------------------------------\n- Installing renv ...                           OK [installed binary and cached in 1.1s]\nSuccessfully installed 1 package in 1.3 seconds.\n",
+        "> ",
+        "> ",
+        "renv::activate()",
+        "\u001BG3;Restarting R session...\u001Bg"
+    ]
+}
